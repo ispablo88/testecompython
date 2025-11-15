@@ -1,0 +1,39 @@
+#calculadora em python
+
+def calculadora():
+    print("=== caculadora python ===")
+    print("Escolha a opração:")
+    print("1 - soma")
+    print("2 - subtração")
+    print("3 - mutiplicação")
+    print("4 - divisão")
+    print("0 - sair")
+    
+    while True:
+        opc = input("\nOperação: ")
+        
+        if opc == "0":
+            print("Saindo... Bye,Bye, fui!")
+            break
+        
+        if opc not in ["1", "2", "3", "4"]:
+            print("Operação  invalida! Tente novamente.")
+            continue
+        
+        n1 = float(input("Digite o primeiro número:"))
+        n2 = float(input("Digite o segundo número:"))
+        
+        if opc == "1":
+            print("Resultado:", n1 + n2)
+        elif opc == "2":
+            print("Resultado:", n1 - n2)
+        elif opc == "3":
+            print("Resultado:", n1 * n2)
+        elif opc == "4":
+            if n2 == 0:
+                print("Erro: divisão por zero!")
+            else:
+                print("resultado:", n1 / n2)
+            
+calculadora()            
+            
